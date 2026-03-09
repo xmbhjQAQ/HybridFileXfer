@@ -9,9 +9,9 @@ USB2.0+WIFI6_5G:160mhz+WIFI6_2.4G:40mhz 可以跑到200+MB/s！
 
 ## 速度测试（USB2.0+WIFI6:GbE）
 
-![PixPin_2024-04-15_20-42-19](PixPin_2024-04-15_20-42-19.png)
+![PixPin_2024-04-15_20-42-19](docs/assets/PixPin_2024-04-15_20-42-19.png)
 
-![PixPin_2024-04-15_20-45-49](PixPin_2024-04-15_20-45-49.png)
+![PixPin_2024-04-15_20-45-49](docs/assets/PixPin_2024-04-15_20-45-49.png)
 
 
 
@@ -56,7 +56,7 @@ USB_ADB的连接需要USB调试，请到开发者选项中打开，**如果你�
 
 |                        选择模式与网卡                        |                           电脑连接                           |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| ![Screenshot_2024-10-13-13-21-20-325_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-13-21-20-325_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-13-20-59-747_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-13-20-59-747_top.weixiansen574.hybridfilexfer.jpg) |
+| ![Screenshot_2024-10-13-13-21-20-325_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-13-21-20-325_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-13-20-59-747_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-13-20-59-747_top.weixiansen574.hybridfilexfer.jpg) |
 
 ### 电脑客户端连接
 
@@ -177,7 +177,7 @@ paru -S hybridfilexfer-git
 
 转发完毕后，即可勾选使用USB_ADB网卡。同时，控制通道也可以选择USB_ADB的本地地址127.0.0.1（不是必须的）
 
-![手机对传](手机对传.jpg)
+![手机对传](docs/assets/手机对传.jpg)
 
 ## 传输
 
@@ -193,7 +193,7 @@ UI是双排文件管理器（照搬的MT管理器）。左边文件列表是当�
 
 |                                                              |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![Screenshot_2024-10-13-13-59-51-358_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-13-59-51-358_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-14-00-12-221_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-14-00-12-221_top.weixiansen574.hybridfilexfer.jpg) |
+| ![Screenshot_2024-10-13-13-59-51-358_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-13-59-51-358_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-14-00-12-221_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-14-00-12-221_top.weixiansen574.hybridfilexfer.jpg) |
 
 
 传输完毕后，点击右上角“←”退出文件列表，点击停止服务器以正常断开与电脑的连接。
@@ -216,7 +216,7 @@ v1.2.0新增书签功能。
 
 | 右上角菜单                                                   | 添加书签                                                     | 书签列表                                                     |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![Screenshot_2024-10-13-14-16-19-518_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-14-16-19-518_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-14-16-22-997_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-14-16-22-997_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-14-20-12-558_top.weixiansen574.hybridfilexfer](Screenshot_2024-10-13-14-20-12-558_top.weixiansen574.hybridfilexfer.jpg) |
+| ![Screenshot_2024-10-13-14-16-19-518_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-14-16-19-518_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-14-16-22-997_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-14-16-22-997_top.weixiansen574.hybridfilexfer.jpg) | ![Screenshot_2024-10-13-14-20-12-558_top.weixiansen574.hybridfilexfer](docs/assets/Screenshot_2024-10-13-14-20-12-558_top.weixiansen574.hybridfilexfer.jpg) |
 
 *演示中的~/Android/data/……目录需要root访问（安卓11以上）*
 
@@ -232,9 +232,9 @@ v1.2.0新增书签功能。
 
 禁止以任何形式在飞机杯社区（酷安）分享本软件，否则后果自负！
 
-![酷安真正的logo](飞机杯社区（迫真）.svg)
+![酷安真正的logo](docs/assets/飞机杯社区（迫真）.svg)
 
-![IMG_20241125_235527](IMG_20241125_235527.jpg)
+![IMG_20241125_235527](docs/assets/IMG_20241125_235527.jpg)
 
 酷安斐济杯文章来源[https://mp.weixin.qq.com/s/gt8DiwC3kWmyzjLCze1TRg](https://mp.weixin.qq.com/s/gt8DiwC3kWmyzjLCze1TRg)
 
@@ -250,7 +250,7 @@ v1.2.0新增书签功能。
 
 [查看赞助名单](./赞助名单.md)
 
-![1706328825823](1706328825823.jpg)
+![1706328825823](docs/assets/1706328825823.jpg)
 
 
 
@@ -281,4 +281,5 @@ PR列表个人头像表达含义属于他们的自由。与本项目主无关！
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=weixiansen574/HybridFileXfer&type=Date)](https://www.star-history.com/#weixiansen574/HybridFileXfer&Date)
+
 

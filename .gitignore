@@ -1,0 +1,21 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Temp / logs
+*.log
+*.tmp
+*.bak
+
+# Local analysis artifacts
+issue106.html
+
+# Java / Android build outputs
+**/build/
+**/out/codex-verify/
+
+# IDE
+.idea/
+.vscode/

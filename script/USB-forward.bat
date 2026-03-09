@@ -1,21 +1,17 @@
 @echo off
-chcp 65001
+chcp 65001 >nul
 setlocal enabledelayedexpansion
 
-:: Constants
 set PORT=5740
 
-:: Get the list of devices (skip the header line)
 set deviceCount=0
-for /f "skip=1 tokens=1" %%a in ('adb devices') do (
-    if not "%%a"=="" (
-        :: Exclude empty lines
+for /f "skip=1 tokens=1,2" %%a in ('adb devices') do (
+    if "%%b"=="device" (
         set /a deviceCount+=1
         set "device[!deviceCount!]=%%a"
     )
 )
 
-:: Check if exactly two devices are connected
 if %deviceCount% neq 2 (
     echo Detected devices: %deviceCount%. Please connect exactly two phones!
     echo Connected devices:
@@ -26,7 +22,6 @@ if %deviceCount% neq 2 (
     exit /b
 )
 
-:: Get the display names of the two devices (format: DeviceName:DeviceID)
 call :getDeviceDisplay 1 deviceDisplay1
 call :getDeviceDisplay 2 deviceDisplay2
 
@@ -53,6 +48,11 @@ echo Selected Phone A: %deviceA%
 echo Selected Phone B: %deviceB%
 
 echo.
+echo Applying ADB optimization (adb_burst_mode=1) on both devices...
+call :enableBurst %deviceA%
+call :enableBurst %deviceB%
+echo ADB optimization command sent.
+
 echo Setting up port forwarding...
 adb -s %deviceA% forward tcp:%PORT% tcp:%PORT%
 adb -s %deviceB% reverse tcp:%PORT% tcp:%PORT%
@@ -62,8 +62,17 @@ echo Port forwarding setup complete!
 pause
 exit /b
 
+:enableBurst
+setlocal
+set "devID=%1"
+adb -s %devID% shell settings put global adb_burst_mode 1 >nul 2>&1
+if errorlevel 1 (
+    adb -s %devID% shell su -c "settings put global adb_burst_mode 1" >nul 2>&1
+)
+endlocal
+goto :eof
+
 :printDeviceName
-:: Parameter: Device ID, output format: DeviceName:DeviceID
 setlocal
 set "devID=%1"
 for /f "delims=" %%n in ('adb -s %devID% shell settings get global device_name 2^>nul') do (
@@ -77,9 +86,7 @@ endlocal
 goto :eof
 
 :getDeviceDisplay
-:: Parameter 1: Device index; Parameter 2: Output variable name
 setlocal
-set "devID="
 set "devID=!device[%1]!"
 for /f "delims=" %%n in ('adb -s !devID! shell settings get global device_name 2^>nul') do (
     set "devName=%%n"
